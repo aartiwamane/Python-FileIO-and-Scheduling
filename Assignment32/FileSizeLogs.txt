@@ -1,0 +1,10 @@
+------------------------------------------------------------
+Inside Log for Monitoring File size 
+------------------------------------------------------------
+file name : File_Read.py
+Full path : Marvellous\Mumbai\File_Read.py
+File size : 349bytes 
+------------------------------------------------------------
+Date of File Creation : 2026-07-25
+Time of File creation : 11:20:29.555701
+------------------------------------------------------------
